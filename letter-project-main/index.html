@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For my Gea</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scene">
+        <!-- Garden with tulips -->
+        <div class="garden">
+            <div class="tulip tulip-1">
+                <div class="stem"></div>
+                <div class="leaf leaf-left"></div>
+                <div class="leaf leaf-right"></div>
+                <div class="flower">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                </div>
+            </div>
+            
+            <div class="tulip tulip-2">
+                <div class="stem"></div>
+                <div class="leaf leaf-left"></div>
+                <div class="leaf leaf-right"></div>
+                <div class="flower">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                </div>
+            </div>
+            
+            <div class="tulip tulip-3">
+                <div class="stem"></div>
+                <div class="leaf leaf-left"></div>
+                <div class="leaf leaf-right"></div>
+                <div class="flower">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                </div>
+            </div>
+            
+            <div class="tulip tulip-4">
+                <div class="stem"></div>
+                <div class="leaf leaf-left"></div>
+                <div class="leaf leaf-right"></div>
+                <div class="flower">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                </div>
+            </div>
+            
+            <div class="tulip tulip-5">
+                <div class="stem"></div>
+                <div class="leaf leaf-left"></div>
+                <div class="leaf leaf-right"></div>
+                <div class="flower">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                </div>
+            </div>
+
+            <div class="grass"></div>
+        </div>
+
+        <!-- Closed Love Letter (hidden initially) -->
+        <div class="letter-envelope" id="letterEnvelope">
+            <div class="envelope-body">
+                <div class="envelope-top"></div>
+                <div class="heart-slot" id="heartSlot"></div>
+            </div>
+        </div>
+
+        <!-- Heart Button -->
+        <div class="heart-button-container" id="heartButtonContainer">
+            <button class="heart-button" id="heartButton">
+                <svg class="heart-icon" viewBox="0 0 32 29.6">
+                    <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                    c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Flying Heart (clone for animation) -->
+        <div class="flying-heart" id="flyingHeart">
+            <svg class="heart-icon" viewBox="0 0 32 29.6">
+                <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+            </svg>
+        </div>
+
+        <!-- Opened Love Letter -->
+        <div class="letter-container" id="letterContainer">
+            <div class="letter-paper">
+                <div class="letter-border">
+                    <div class="letter-corner corner-tl"></div>
+                    <div class="letter-corner corner-tr"></div>
+                    <div class="letter-corner corner-bl"></div>
+                    <div class="letter-corner corner-br"></div>
+                </div>
+                
+                <div class="letter-content">
+                    <div class="letter-header">
+                        <div class="decorative-line"></div>
+                        <h2 class="letter-title">A note from my heart to yours</h2>
+                        <div class="decorative-line"></div>
+                    </div>
+                    
+                    <div class="letter-body" id="letterBody"></div>
+                    
+                    <div class="signature-section">
+                        <img src="ttd.png" alt="Signature" class="signature" onerror="this.style.display='none'" />
+                    </div>
+                </div>
+                
+                <div class="watermark">Your Ingram</div>
+            </div>
+        </div>
+    </div>
+    <audio id="bgMusic" loop>
+      <source src="music.mp3" type="audio/mpeg">
+  </audio>
+    <script src="script.js"></script>
+</body>
+</html>
